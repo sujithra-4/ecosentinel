@@ -1,0 +1,43 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Flask and local runtime files
+instance/
+.webassets-cache
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated charts/cache files
+charts/*.png
+charts/*.jpg
+charts/*.jpeg
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
